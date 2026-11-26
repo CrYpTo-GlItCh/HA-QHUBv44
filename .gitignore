@@ -1,0 +1,64 @@
+# ==============================================================================
+# QOSMIQ-HAOS // v4.4-INTERSTELLAR .gitignore (Publish-Safe)
+# ==============================================================================
+
+# Secrets, Environment Configs & Keys
+.env
+.env.*
+*.env
+config/qosmiq.env
+secrets.yaml
+*.key
+*.pem
+*.crt
+*.token
+
+# Generated Runtime Web & Proxy Artifacts
+web/ops-status.json
+web/qosmiq-env.js
+web/source-qruzer-hub.html
+config/nginx-routes.conf
+config/compose.files
+config/services.registry
+
+# Persistent Host Data, Containers, Backups & Logs
+docker-root/
+data/
+backups/
+logs/
+src/
+*.tar.zst
+*.tar.gz
+*.sha256
+*.log
+*.bak
+
+# Home Assistant & Database Runtime State
+.storage/
+.cloud/
+deps/
+tts/
+home-assistant_v2.db*
+home-assistant.log*
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sql
+
+# Python Bytecode & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
