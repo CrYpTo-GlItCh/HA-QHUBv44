@@ -10,7 +10,7 @@ Minimal, hardened, single-script **Debian 13 (Trixie)** deployment bundling a co
 
 Designed to be **publish-safe and offline-first**: zero embedded API keys, zero external CDN dependencies, zero private data leakage, instant `file://` / air-gapped Nginx / GitHub Pages support, and an automated container-hardening & secret scanner built directly into the CLI.
 
-**LIVE DEMO PREVIEW:** [https://crypto-glitch.github.io/HA-QHUB/](https://crypto-glitch.github.io/HA-QHUBv44/)
+**LIVE DEMO PREVIEW:** [https://crypto-glitch.github.io/HA-QHUBv44/](https://crypto-glitch.github.io/HA-QHUBv44/)
 
 ### Quick Navigation
 - [Beginner Quick Start & Install](#beginner-quick-start--install) *(Novice-friendly 3-step Debian deploy, instant browser demo & HA setup)*
@@ -27,7 +27,7 @@ Choose **Option A** if you just want to try the dashboard immediately on any lap
 
 ### Option A: Zero-Install Instant Demo *(30 Seconds)*
 No server, Docker, or Home Assistant required:
-1. Open the hosted preview at **[crypto-glitch.github.io/HA-QHUB](https://crypto-glitch.github.io/HA-QHUB/)**, **or** download `index.html` and double-click it locally (`file://`).
+1. Open the hosted preview at **[crypto-glitch.github.io/HA-QHUBv44](https://crypto-glitch.github.io/HA-QHUBv44/)**, **or** download `index.html` and double-click it locally (`file://`).
 2. QOSMIQ-HUD boots straight into **Interactive Simulation Mode** with realistic median defaults, working toggles, live canvas camera loops + AI Vision overlays, Open Satellite map tiles, local audio synth, and a **`+ Simulate HA Device`** button.
 3. Click any of the **9 hub tabs** across the top bar (or press keys `1`–`9`) to explore every workstation screen.
 
