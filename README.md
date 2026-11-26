@@ -10,7 +10,7 @@ Minimal, hardened, single-script **Debian 13 (Trixie)** deployment bundling a co
 
 Designed to be **publish-safe and offline-first**: zero embedded API keys, zero external CDN dependencies, zero private data leakage, instant `file://` / air-gapped Nginx / GitHub Pages support, and an automated container-hardening & secret scanner built directly into the CLI.
 
-**LIVE DEMO PREVIEW:** [https://crypto-glitch.github.io/HA-QHUB/](https://crypto-glitch.github.io/HA-QHUB/)
+**LIVE DEMO PREVIEW:** [https://crypto-glitch.github.io/HA-QHUB/](https://crypto-glitch.github.io/HA-QHUBv44/)
 
 ### Quick Navigation
 - [Beginner Quick Start & Install](#beginner-quick-start--install) *(Novice-friendly 3-step Debian deploy, instant browser demo & HA setup)*
@@ -38,7 +38,7 @@ No server, Docker, or Home Assistant required:
 1. **Install Debian 13 (Trixie):** Start with a fresh minimal 64-bit install (`x86_64` or `arm64`) with OpenSSH enabled.
 2. **Run the installer as `root`:**
    ```bash
-   git clone https://github.com/CrYpTo-GlItCh/HA-QHUB.git
+   git clone https://github.com/CrYpTo-GlItCh/HA-QHUBv44.git
    cd HA-QHUB
    chmod +x qhubv44instub.sh
    ./qhubv44instub.sh
